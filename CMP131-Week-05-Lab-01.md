@@ -442,22 +442,17 @@ When `even_or_odd.py` runs, it must:
 
 # Required Organization
 
-Organize the assignment as follows:
+Keep the following files in the repository root:
 
-* `Week-05`
-
-  * `Lab-01`
-
-    * `CMP131-Week-05-Lab-0.md1.md`
-    * `AI-Use-Report.md`
-    * `src`
-
-      * `temperature_category.py`
-      * `even_or_odd.py`
+* `CMP131-Week-05-Lab-01.md`
+* `AI-Use-Policy.md`
+* `AI-Use-Report.md`
+* `temperature_category.py`
+* `even_or_odd.py`
 
 # Submission Requirements
 
-Submit or push the complete `Lab-01` folder.
+Commit and push the files below to the repository you created in your own GitHub account. Submit your public repository link in Blackboard Ultra as directed.
 
 The submission must include:
 
