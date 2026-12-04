@@ -9,6 +9,7 @@ Read [CMP131-Week-05-Lab-01.md](CMP131-Week-05-Lab-01.md) completely before begi
 ## Required Files
 
 - `temperature_category.py`
+- `even_or_odd.py`
 - `AI-Use-Policy.md`
 - `AI-Use-Report.md`
 
